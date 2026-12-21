@@ -71,3 +71,9 @@ I'm passionate about **Business Intelligence**, **Data Science**, and **data-dri
 
 ⭐ Feel free to explore my repositories and projects.
 🤝 Open to opportunities in Data Analysis, Business Intelligence, and Technology.
+
+## 🐍 GitHub Contribution Snake
+
+![Snake animation](https://raw.githubusercontent.com/hMuseti/hMuseti/output/github-snake.svg)
+
+---
